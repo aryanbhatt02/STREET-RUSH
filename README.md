@@ -18,6 +18,7 @@ An endless car runner developed using Unity and C#.
 - Restart System
 - Animation System
 - Audio Integration
+- Game Optimization
 
 
 ## Technologies
